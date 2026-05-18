@@ -23,7 +23,7 @@ A video is categorized as a valid **Outlier** ONLY if it meets both conditions:
 
 ## Google Sheets Output Schema
 Log the data into the linked tracker sheet using the following explicit column order:
-[ Date Discovered | Platform | Channel Name | Subscriber Count | Video Title | Total Views | Sub-to-View Ratio | Video URL | 3-Sec Hook Breakdown | Predicted DM Share Trigger ]
+[ Post Name | Indian or International? | Name of YT Channel | Link on YouTube | Average views per Short, on the channel | YouTube Channel Size (subs) | Total views on YouTube | Is it also posted on Instagram? | Account name on Instagram | Link on Instagram | Average Views per Reel, on the page | Page follower count | Total views on Instagram | To replicate or not? ]
 
 ## System Error Handling
 - If a channel has hidden subscriber/follower counts, default the channel baseline calculation to a flat 10,000,000 view filter gate.

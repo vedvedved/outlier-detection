@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Raw scraper output (large, regenerated daily)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
